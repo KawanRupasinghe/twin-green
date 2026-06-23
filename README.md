@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌿 Twin Green
 
-## Getting Started
+A modern, minimal website for **Twin Green**, a cozy twin cabana located in the beautiful hills of **Hatton, Sri Lanka**.
 
-First, run the development server:
+This project is being developed by three university students as part of a real-world software project. The first phase focuses on building a responsive, static website with a clean and immersive user experience. Future phases will introduce a backend-powered booking system, an admin dashboard, and dynamic content management.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Features (Phase 1)
+
+- Responsive modern UI
+- Minimal nature-inspired design
+- Continuous scrolling homepage
+- Cabana details
+- Image gallery
+- Location and nearby attractions
+- Contact & WhatsApp booking
+- SEO-friendly structure
+
+---
+
+## 🚀 Future Features
+
+- Online booking system
+- Availability calendar
+- Admin dashboard
+- Booking management
+- Dynamic pricing
+- Customer reviews
+- Secure authentication
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- Next.js
+- React
+- Tailwind CSS
+- TypeScript
+
+### Backend (Planned)
+- ASP.NET Core Web API
+- MySQL
+- Entity Framework Core
+- JWT Authentication
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── app/
+├── components/
+├── assets/
+├── data/
+├── lib/
+└── types/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📄 Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Home
+- The Cabana
+- Gallery
+- Location
+- Contact
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Design Inspiration
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The website follows a clean, minimal aesthetic inspired by modern boutique cabins and eco-retreats, emphasizing:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Large immersive photography
+- Spacious layouts
+- Natural color palette
+- Smooth user experience
+- Elegant typography
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👥 Team
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed by three undergraduate software engineering students as a collaborative project.
+
+---
+
+## 📍 Location
+
+**Twin Green**
+Hatton, Sri Lanka
+
+---
+
+## 📌 Status
+
+🚧 Currently in development (Phase 1 - Static Website)
